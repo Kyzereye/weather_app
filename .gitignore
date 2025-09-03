@@ -1,0 +1,8 @@
+.venv
+.idea
+/templates/.ipynb_checkpoints
+/data/data_small.zip
+/data/data.zip
+
+.ipynb_checkpoints
+/Untitled.ipynb
